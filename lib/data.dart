@@ -44,7 +44,7 @@ final List<Map<String, dynamic>> pocketMedicineData = [
             {
               "drug": "3. Bosmin (Epinephrine)",
               "dose":
-                  "濃 (Pure): Max 20 cc/hr\n稀 (**1mg in 19mL NS**): Run 0.6-30 cc/hr",
+                  "稀 (**1mg in 19mL NS**): Run 0.6-30 cc/hr\n[警示] 原液 (1mg/mL) 20 cc/hr ≈ 333 mcg/min，勿常規使用，須由後線決定",
             },
             {
               "drug": "4. Dopamine (Easydopa)",
@@ -59,7 +59,7 @@ final List<Map<String, dynamic>> pocketMedicineData = [
             {
               "drug": "Epinephrine (救命首選)",
               "dose":
-                  "輕中度: **0.5mg (1:1000) IM** (大腿外側)\n嚴重/休克: **1mg (1:10000) IV** slow push",
+                  "首選: **0.5mg (1:1000) IM** (大腿外側，5-15min 可重複)\nIM 無效/休克 (有脈搏): **0.05-0.1mg (1:10000, 0.5-1mL) IV** 1-2min 慢推，或改 infusion\n[警示] **1mg IV 僅用於 cardiac arrest**",
             },
             {"drug": "輔助藥物", "dose": "N/S 全速輸注 + Solu-Cortef + Antihistamine"},
           ],
@@ -171,7 +171,7 @@ final List<Map<String, dynamic>> pocketMedicineData = [
             {
               "drug": "Epinephrine (IV)",
               "dose":
-                  "[警示] **僅用於危及生命休克**\n**1 mg (1:10,000) IV** 緩慢推注 (稀釋成 10mL 那種)",
+                  "[警示] **僅用於危及生命休克**\n有脈搏: **0.05-0.1 mg (1:10,000, 0.5-1mL) IV** 1-2min 慢推，或改 infusion\n**1 mg IV 僅用於 cardiac arrest**",
             },
             {
               "drug": "輔助藥物",
@@ -312,7 +312,7 @@ final List<Map<String, dynamic>> pocketMedicineData = [
             {
               "drug": "Keppra (Levetiracetam)",
               "dose":
-                  "首選 (副作用少)\n**Loading**: 40-60 mg/kg (約 **2000mg**) in 100mL NS run >10min\nMaintain: 500-1000mg q12h (依腎功能調整)",
+                  "首選 (副作用少)\n**Loading**: 40-60 mg/kg (**Max 4500mg**; 60kg 約 2400-3600mg) in 100mL NS run >10min\nMaintain: 500-1000mg q12h (依腎功能調整)",
             },
             {
               "drug": "Depakine (Valproate)",
@@ -393,9 +393,9 @@ final List<Map<String, dynamic>> pocketMedicineData = [
               "dose": "目標: **< 185/110** mmHg\n藥物: Nicardipine / Labetalol",
             },
             {
-              "drug": "治療後 (After 72h)",
+              "drug": "治療後 24hr 內",
               "dose":
-                  "目標: **< 180/105** mmHg\n⚠️ **禁忌**: 嚴禁降至 < 140 (Class 3 Harmful)\n*若掉太低需給水或升壓劑維持灌流*",
+                  "目標: **< 180/105** mmHg\n⚠️ **EVT 後 72hr 內**: 嚴禁 SBP 降至 < 140 (Class 3 Harmful)\n*若掉太低需給水或升壓劑維持灌流*",
             },
           ],
         },
@@ -492,7 +492,7 @@ final List<Map<String, dynamic>> pocketMedicineData = [
             {
               "drug": "Amiodarone (二線)",
               "dose":
-                  "Loading: **300mg (2支)** IV push -> 150mg\nPump: **900mg in D5W 500cc**\nRun **34 cc/hr** (6hr) -> **17 cc/hr** (18hr)",
+                  "Loading (有脈搏): **150mg in 100mL D5W run 10min**\n[警示] 300mg IV push 僅用於 VF/pVT arrest\nPump: **900mg in D5W 500cc**\nRun **34 cc/hr** (6hr) -> **17 cc/hr** (18hr)",
             },
           ],
         },
@@ -637,7 +637,7 @@ final List<Map<String, dynamic>> pocketMedicineData = [
     "subtitle": "On Call: 危急排除與處置",
     "content": {
       "diagnosis": [
-        "[警示] 初步診斷前避免隨意使用止痛藥 (以免掩蓋徵象)",
+        "[處置] 可及早止痛，不需等診斷確立 (Cochrane: 不掩蓋徵象、不延誤診斷)；止痛後持續重新評估",
         "[危急] 臟器穿孔/破裂 (Perforated Viscus): 休克風險",
         "[危急] 上行性膽管炎 (Cholangitis): 敗血性休克",
         "[危急] 大量出血: AAA 破裂, 子宮外孕, 脾臟破裂",
@@ -652,7 +652,7 @@ final List<Map<String, dynamic>> pocketMedicineData = [
             {"drug": "處置", "dose": "禁食 (NPO) + IV 輸液補充"},
             {
               "drug": "Meperidine (Demerol)",
-              "dose": "50-150 mg IM/SC q3-4h (止痛首選)",
+              "dose": "50-150 mg IM/SC q3-4h (非首選; 優先 Morphine/Fentanyl。腎差/老人避免，代謝物可致 Seizure)",
             },
           ],
         },
@@ -1057,11 +1057,11 @@ final List<Map<String, dynamic>> pocketMedicineData = [
           "category": "C. 鉀離子 (Potassium)",
           "items": [
             {
-              "drug": "K < 3.0",
-              "dose": "🚨 **Hold Insulin Pump!** 先補鉀再說 (防心律不整)",
+              "drug": "K < 3.5",
+              "dose": "🚨 **Hold Insulin Pump!** 先補鉀 (10-20 mEq/hr) 至 > 3.5 再給 Insulin (2024 consensus; 防心律不整)",
             },
             {
-              "drug": "K 3.0-4.0",
+              "drug": "K 3.5-5.0",
               "dose": "Insulin 使用中預期會降，**預防性補鉀** (周邊 IV / 口服)",
             },
           ],
@@ -1270,7 +1270,7 @@ final List<Map<String, dynamic>> pocketMedicineData = [
             {
               "drug": "Nicardipine Pump",
               "dose":
-                  "4 amp (40mg) in 100mL NS -> **Run 10 mL/hr** (Stroke SBP<140)",
+                  "4 amp (40mg) in 100mL NS -> **Run 10 mL/hr** (SBP 130-140 僅適用 ICH; Ischemic stroke 勿套用)",
             },
             {
               "drug": "NTG (Millisrol) 原液",
@@ -1731,7 +1731,7 @@ final List<Map<String, dynamic>> pocketMedicineData = [
         "[HE] **肝腦病變**: Ammonia 與病情不一定相關。看 Asterixis (撲翼震顫)。",
         "[SBP] **自發性腹膜炎**: Ascites PMN ≥ 250。常見 E. coli / Klebsiella。",
         "[Cholecystitis] **Murphy's sign (+)**。US: Wall > 4mm, Pericholecystic fluid。",
-        "[Pancreatitis] **Ranson / BISAP score** 評估嚴重度。大量輸液為關鍵。",
+        "[Pancreatitis] **Ranson / BISAP score** 評估嚴重度。適量輸液並定時重評 (避免 overload)。",
       ],
       "treatment": [
         {
@@ -1767,7 +1767,7 @@ final List<Map<String, dynamic>> pocketMedicineData = [
             {
               "drug": "輸液 (Hydration)",
               "dose":
-                  "**LR / NS** 大量輸注 (250-500ml/hr) 維持尿量\n*痛控制: Morphine / Demerol*",
+                  "**LR** 1.5 mL/kg/hr；低血容先 bolus 10 mL/kg (WATERFALL)\n依尿量/灌流調整，避免 overload\n*痛控制: Morphine / Fentanyl*",
             },
             {
               "drug": "高血脂 (TG>1000)",
@@ -2752,7 +2752,7 @@ final List<Map<String, dynamic>> pocketMedicineData = [
             {"drug": "原則", "dose": "需 Cover **Pseudomonas**"},
             {
               "drug": "經驗性",
-              "dose": "Tazocin / Cefepime / Ceftazidime (Brosym)",
+              "dose": "Tazocin / Cefepime / Ceftazidime / Brosym (Cefoperazone-Sulbactam)",
             },
             {"drug": "升階", "dose": "Meropenem / Doripenem (注意: Ertapenem 無效!)"},
           ],
@@ -3115,7 +3115,7 @@ final List<Map<String, dynamic>> pocketMedicineData = [
           "### 處置原則\n1. **強度換算**：PO : SC : IV = 1 : 2 : 3。\n2. **初次使用**：非末期/Naive 病人盡量別亂開。術後常見: Morphine 5mg in 100mL NS run 15min Q6H prn。\n3. **調整原則**：不要病人一喊痛就調高。每日增加總量以不超過前 24hr 的 1/3 為原則。\n4. **救援劑量 (Rescue)**：一次 prn = 每日總量的 10-20% (或 1/6)。",
       "diagnosis": [
         "[解毒] **RR < 8** 或 **Pinpoint pupil**: 懷疑中毒 -> Naloxone",
-        "[警示] **Fentanyl 貼片**: Onset 慢 (6-12hr)，不適合急性止痛。一片 = 60mg PO Morphine。",
+        "[警示] **Fentanyl 貼片**: Onset 慢 (6-12hr)，不適合急性止痛。25 mcg/hr 約 = PO Morphine 60mg/day (須依貼片規格換算)。",
         "[警示] **長效口服 (MST)**: 不可磨粉/剝半 (吞嚥困難禁用)。",
         "[換算] 口服 Morphine 2 mg = 皮下 Morphine 1 mg。",
       ],
@@ -3163,7 +3163,7 @@ final List<Map<String, dynamic>> pocketMedicineData = [
             {
               "drug": "ICU Pump (原液)",
               "dose":
-                  "Fentanyl (500mcg/10mL) 1 amp **Run 1-3 ml/hr**\n調整: ± 5cc/hr (Max 20cc/hr)",
+                  "Fentanyl (500mcg/10mL) 1 amp **Run 1-3 ml/hr**\n原液 50 mcg/mL: 1 ml/hr = 50 mcg/hr\n[警示] 小幅調整，上限依院內 protocol (20 ml/hr = 1000 mcg/hr!)",
             },
             {
               "drug": "ICU Pump (稀釋)",
@@ -3502,7 +3502,7 @@ final List<Map<String, dynamic>> pocketMedicineData = [
           "items": [
             {
               "drug": "IVT/EVT 治療後",
-              "dose": "舊: < 180/105 (部分指引建議 <140)\n新: **< 180/105** (嚴禁 < 140)",
+              "dose": "舊: < 180/105 (部分指引建議 <140)\n新: **< 180/105** x24hr (EVT 後嚴禁 SBP < 140)",
             },
             {
               "drug": "原因",
@@ -4473,7 +4473,7 @@ final List<Map<String, dynamic>> pocketMedicineData = [
         {
           "category": "B. 抑制周邊T4→T3轉換",
           "items": [
-            {"drug": "PTU", "dose": "500-1000 mg 起始後1小時給予（PTU抑制T4→T3）"},
+            {"drug": "PTU", "dose": "同 A 項劑量，不另外重複給（PTU 兼具抑制T4→T3）"},
             {"drug": "Hydrocortisone", "dose": "300 mg IV 起始 → 100 mg Q8H（抑制T4→T3 + 补充相對腎上腺不足）"},
             {"drug": "Propranolol", "dose": "60-80 mg PO/NGT Q4-6H（抑制T4→T3）"},
           ],
@@ -4510,7 +4510,7 @@ final List<Map<String, dynamic>> pocketMedicineData = [
         {
           "category": "A. 即刻處理（不要等檢驗結果）",
           "items": [
-            {"drug": "Hydrocortisone", "dose": "200 mg IV 起始 bolus → 200-300 mg/day（continuous IVD 或 50 mg Q6H）"},
+            {"drug": "Hydrocortisone", "dose": "100 mg IV bolus → 200 mg/24hr（continuous IVD 或 50 mg Q6H）"},
             {"drug": "NS 1L", "dose": "快速输注（第一小時）"},
             {"drug": "D50W", "dose": "低血糖時 25-50 mL IV"},
           ],
@@ -4607,7 +4607,7 @@ final List<Map<String, dynamic>> pocketMedicineData = [
         {
           "category": "B. 單純蕁麻疹",
           "items": [
-            {"drug": "Cetirizine (Xyzal)", "dose": "10mg PO QD（2代抗組織胺）"},
+            {"drug": "Levocetirizine (Xyzal)", "dose": "5mg PO QD（2代抗組織胺；Cetirizine 則為 10mg QD）"},
             {"drug": "Chlorpheniramine", "dose": "4mg PO TID（1代，嗜睡）"},
           ],
         },
@@ -4761,6 +4761,12 @@ final List<Map<String, dynamic>> pocketMedicineData = [
 // 更新日誌資料 (請把這段貼在 data.dart 最下面)
 // ==========================================
 final List<Map<String, String>> updateLog = [
+  {
+    "version": "v1.7.1",
+    "date": "2026/12/30",
+    "content":
+        "劑量安全修正: Anaphylaxis IV Epinephrine、Amiodarone (有脈搏)、Fentanyl 原液 pump、Bosmin 原液、DKA 鉀離子門檻、Adrenal crisis、Keppra 上限、Stroke 血壓、胰臟炎輸液與止痛、Brosym/Xyzal 成分",
+  },
   {
     "version": "v1.7.0",
     "date": "2026/07/20",
