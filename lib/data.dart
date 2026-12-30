@@ -665,7 +665,7 @@ final List<Map<String, dynamic>> pocketMedicineData = [
             },
             {
               "drug": "H2 Blockers",
-              "dose": "Famotidine 40mg PO hs 或 Ranitidine 300mg hs",
+              "dose": "Famotidine 40mg PO hs\n(Ranitidine 自 2020/8 起台灣暫停供應使用, NDMA)",
             },
           ],
         },
@@ -973,7 +973,7 @@ final List<Map<String, dynamic>> pocketMedicineData = [
           "### 判讀三部曲\n1. **pH**: 酸 (<7.35) vs 鹼 (>7.45)\n2. **PCO2**: 呼吸性 (異常) vs 代謝性 (正常/代償)\n3. **Anion Gap (AG)**: 若代酸必算。正常 12±2。\n   * **AG 上升**: 找 GOLD MARK (Glycols, Oxyproline, Lactate, Methanol, Aspirin, Renal, Ketoacidosis)。\n   * **AG 正常**: 算 **Urine AG (UAG)**。\n     * 負值: 腹瀉 (腸道流失)\n     * 正值: RTA (腎小管酸中毒)",
       "diagnosis": [
         "[公式] **Anion Gap**: Na - (Cl + HCO3)",
-        "[公式] **Delta Ratio**: (AG-12) / (24-HCO3)。<0.4 (NAGMA), 1-2 (单纯高AG), >2 (代鹼)",
+        "[公式] **Delta Ratio**: (AG-12) / (24-HCO3)。<0.4 (NAGMA), 1-2 (單純高AG), >2 (代鹼)",
         "[公式] **Winters**: PCO2 = 1.5 x HCO3 + 8 ± 2 (代酸代償)",
         "[危急] **pH < 7.1**: 嚴重酸中毒，考慮 Bicarb 治療 (尤其是 AKI/RTA)",
         "[鑑別] **代鹼 (Met. Alk)**: 測尿氯 (U_Cl)。<25 (嘔吐/利尿劑), >40 (高醛固酮/低鉀)",
@@ -2805,7 +2805,7 @@ final List<Map<String, dynamic>> pocketMedicineData = [
           "items": [
             {
               "drug": "Vancomycin",
-              "dose": "需 Loading。監測 Trough (15-20 mcg/mL)\nMIC ≥ 2 建議換藥",
+              "dose": "需 Loading。嚴重 MRSA 監測 AUC24 400-600 (ASHP/IDSA 2020，不再單看 Trough 15-20)\nMIC ≥ 2 建議換藥",
             },
             {
               "drug": "Teicoplanin",
@@ -3023,7 +3023,7 @@ final List<Map<String, dynamic>> pocketMedicineData = [
             {
               "drug": "2. Thionamide (抑制合成)",
               "dose":
-                  "**PTU** (首選): 500-1000mg loading -> 250mg q4h (抑制T4轉T3)\n**Methimazole**: 20-40mg q4h-q6h (Max 120mg/day)",
+                  "**PTU** (首選): 500-1000mg loading -> 250mg q4h (抑制T4轉T3)\n**Methimazole**: 60-80mg/day 分次 (如 20mg q6h; ATA)",
             },
             {
               "drug": "3. Iodine (抑制釋放)",
@@ -3660,7 +3660,7 @@ final List<Map<String, dynamic>> pocketMedicineData = [
         {
           "category": "A. BZD 一線（癲癇 ≥ 5 分鐘）",
           "items": [
-            {"drug": "Lorazepam (Ativan)", "dose": "0.1mg/kg max 4-10mg IVP（首選）"},
+            {"drug": "Lorazepam (Ativan)", "dose": "0.1mg/kg，單次 max 4mg IVP，可重複一次（首選）"},
             {"drug": "Diazepam (Valium)", "dose": "0.2mg/kg max 10mg IVP"},
             {"drug": "Midazolam (Dormicum)", "dose": "0.2mg/kg max 10mg IM（無 IV 時）"},
           ],
@@ -4072,7 +4072,7 @@ final List<Map<String, dynamic>> pocketMedicineData = [
           "category": "B. 胰臟炎",
           "items": [
             {"drug": "止痛", "dose": "Morphine 4mg IM"},
-            {"drug": "積極輸液", "dose": "3 mL/kg/hr 前24hr，留意電解質"},
+            {"drug": "積極輸液", "dose": "LR 1.5 mL/kg/hr；低血容先 bolus 10 mL/kg (WATERFALL: 3 mL/kg/hr 組 overload 較多)，留意電解質"},
             {"drug": "TG > 1000", "dose": "Insulin 0.05-0.1 U/kg/hr + D5W輸液"},
             {"drug": "ERCP 24hr", "dose": "膽結石 + 膽管炎/敗血症/T-bili ≥ 5 mg/dL"},
           ],
@@ -4117,14 +4117,14 @@ final List<Map<String, dynamic>> pocketMedicineData = [
         "[上消化道] 消化性潰瘡、糜爛性胃炎、食道靜脈曲張、 Mallory-Weiss tear",
         "[下消化道] 憩室出血、息肉/腫瘤、腸炎、血管擴張",
         "[BUN/Cr > 36] 可能是上消化道出血（血液被腸道吸收）",
-        "[GI bleeding + 低血壓] 緊急输血 + 內視鏡",
+        "[GI bleeding + 低血壓] 緊急輸血 + 內視鏡",
       ],
       "treatment": [
         {
           "category": "A. 基本處置",
           "items": [
             {"drug": "NPO", "dose": "禁食"},
-            {"drug": "NS 500mL full run", "dose": "低血壓時快速输液压制"},
+            {"drug": "NS 500mL full run", "dose": "低血壓時快速輸液壓制"},
             {"drug": "備血 pRBC 4U", "dose": "大量出血/生命徵象不穩時"},
           ],
         },
@@ -4176,7 +4176,7 @@ final List<Map<String, dynamic>> pocketMedicineData = [
         {
           "category": "B. 腹瀑",
           "items": [
-            {"drug": "Hydration", "dose": "積極输液晶充（根據流失量調整）"},
+            {"drug": "Hydration", "dose": "積極輸液晶充（根據流失量調整）"},
             {"drug": "Loperamide (Imodium)", "dose": "4mg 起始 → 2mg Q4H PRN max 16mg/day"},
             {"drug": "Racecadotril (Hidrasec)", "dose": "60mg PO TID（減少腸液分泌）"},
             {"drug": "Ciprofloxacin", "dose": "侵襲性腸炎/發燒時考慮"},
@@ -4277,8 +4277,8 @@ final List<Map<String, dynamic>> pocketMedicineData = [
           "category": "C. NSAIDs 相關潰痬",
           "items": [
             {"drug": "停用 NSAIDs", "dose": "若可能的話"},
-            {"drug": "PPI 預防", "dose": "高風險患者使用 NSAIDs 時并发 PPI"},
-            {"drug": "有溃疡史", "dose": "H. pylori 除菌後再给 NSAIDs"},
+            {"drug": "PPI 預防", "dose": "高風險患者使用 NSAIDs 時并發 PPI"},
+            {"drug": "有潰瘍史", "dose": "H. pylori 除菌後再給 NSAIDs"},
           ],
         },
       ],
@@ -4425,7 +4425,7 @@ final List<Map<String, dynamic>> pocketMedicineData = [
           "items": [
             {"drug": "找出可逆因素", "dose": "脫水、感染、尿路阻塞、腎毒性藥物"},
             {"drug": "停用 NSAID/ACEI/ARB", "dose": "急性惡化時暫停"},
-            {"drug": "適當輸液", "dose": "脫水時積极补液，但避免過量（心衰竭風險）"},
+            {"drug": "適當輸液", "dose": "脫水時積極補液，但避免過量（心衰竭風險）"},
           ],
         },
         {
@@ -4467,14 +4467,14 @@ final List<Map<String, dynamic>> pocketMedicineData = [
           "items": [
             {"drug": "PTU (Propylthiouracil)", "dose": "500-1000 mg 起始劑量 PO/NGT → 250 mg Q4H"},
             {"drug": "Methimazole", "dose": "60-80 mg 起始 → 20-30 mg Q6-8H（優於PTU，但PTU首過肝臟）"},
-            {"drug": "Iodine ( Lugol's solution)", "dose": "饱和碘化钾溶液（SSKI）5滴 Q6H 或 碘化钠 500 mg IVD Q12H（在PTU 1小時後給）"},
+            {"drug": "Iodine ( Lugol's solution)", "dose": "飽和碘化鉀溶液（SSKI）5滴 Q6H 或 碘化鈉 500 mg IVD Q12H（在PTU 1小時後給）"},
           ],
         },
         {
           "category": "B. 抑制周邊T4→T3轉換",
           "items": [
             {"drug": "PTU", "dose": "同 A 項劑量，不另外重複給（PTU 兼具抑制T4→T3）"},
-            {"drug": "Hydrocortisone", "dose": "300 mg IV 起始 → 100 mg Q8H（抑制T4→T3 + 补充相對腎上腺不足）"},
+            {"drug": "Hydrocortisone", "dose": "300 mg IV 起始 → 100 mg Q8H（抑制T4→T3 + 補充相對腎上腺不足）"},
             {"drug": "Propranolol", "dose": "60-80 mg PO/NGT Q4-6H（抑制T4→T3）"},
           ],
         },
@@ -4483,7 +4483,7 @@ final List<Map<String, dynamic>> pocketMedicineData = [
           "items": [
             {"drug": "Propranolol", "dose": "1-2 mg IV (over 10 min) → 60-80 mg PO Q4H（心率控制）"},
             {"drug": "Esmolol", "dose": "β1-selective，可用於有支氣管痙攣者"},
-            {"drug": "Cold IV fluids", "dose": "積極输液晶充 + 物理降溫"},
+            {"drug": "Cold IV fluids", "dose": "積極輸液晶充 + 物理降溫"},
             {"drug": "Phenytoin", "dose": "癲癇發作時 15-20 mg/kg IVD"},
           ],
         },
@@ -4511,7 +4511,7 @@ final List<Map<String, dynamic>> pocketMedicineData = [
           "category": "A. 即刻處理（不要等檢驗結果）",
           "items": [
             {"drug": "Hydrocortisone", "dose": "100 mg IV bolus → 200 mg/24hr（continuous IVD 或 50 mg Q6H）"},
-            {"drug": "NS 1L", "dose": "快速输注（第一小時）"},
+            {"drug": "NS 1L", "dose": "快速輸注（第一小時）"},
             {"drug": "D50W", "dose": "低血糖時 25-50 mL IV"},
           ],
         },
@@ -4542,7 +4542,7 @@ final List<Map<String, dynamic>> pocketMedicineData = [
     "subtitle": "慢性類固醇使用者的perioperative stress dosing",
     "content": {
       "intro":
-          "### 原則\n1. **任何剂量的類固醇使用 > 2-3週** 即可抑制 HPA 軸。\n2. 手術/感染/創傷時需要**增加劑量**。\n3. 輕中型手術：維持平常劑量或小幅增加。\n4. 重型手術：需要靜脈補充。",
+          "### 原則\n1. **任何劑量的類固醇使用 > 2-3週** 即可抑制 HPA 軸。\n2. 手術/感染/創傷時需要**增加劑量**。\n3. 輕中型手術：維持平常劑量或小幅增加。\n4. 重型手術：需要靜脈補充。",
       "diagnosis": [
         "[HPA軸抑制風險] 使用 > 3週任何劑量類固醇，或使用劑量相當於 prednisolone > 5 mg/day > 4週",
         "[手術分級] Minor: 局部麻醉、小手術；Moderate: 半身/全身麻醉 < 1小時；Major: 大手術 > 1小時",
@@ -4732,7 +4732,7 @@ final List<Map<String, dynamic>> pocketMedicineData = [
           "### 傷口處理原則\n1. **紅、腫、熱、痛、滲液** → 感染疑慮。\n2. **傷口膿樣分泌物** → 需要引流或傷口照護。\n3. **大面積燒燙傷** → 類固醇禁用、燒傷中心。",
       "diagnosis": [
         "[蜂窩性組織炎] 局部紅腫熱痛、發燒 → 系統性抗生素",
-        "[壞死性筋膜炎] 红腫範圍快速擴大 + crepitus → 緊急手術",
+        "[壞死性筋膜炎] 紅腫範圍快速擴大 + crepitus → 緊急手術",
         "[傷口裂開] 評估筋膜層是否完整 → 外科緊急會診",
       ],
       "treatment": [
@@ -4761,6 +4761,12 @@ final List<Map<String, dynamic>> pocketMedicineData = [
 // 更新日誌資料 (請把這段貼在 data.dart 最下面)
 // ==========================================
 final List<Map<String, String>> updateLog = [
+  {
+    "version": "v1.7.2",
+    "date": "2026/12/31",
+    "content":
+        "修正: Vancomycin 監測改 AUC、Lorazepam 單次上限 4mg、Methimazole 劑量、胰臟炎輸液速率、Ranitidine 停用、簡體字",
+  },
   {
     "version": "v1.7.1",
     "date": "2026/12/30",
